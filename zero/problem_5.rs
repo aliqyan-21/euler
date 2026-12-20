@@ -8,7 +8,7 @@ fn is_divisible(n: u64) -> bool {
 }
 
 fn main() {
-    for i in 1..10000000000 {
+    for i in (20..10000000000).step_by(20) {
         if is_divisible(i) {
             println!("{i}");
             break;
